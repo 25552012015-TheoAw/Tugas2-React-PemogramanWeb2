@@ -1,0 +1,295 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f4f8 0%, #d7e3fc 100%) !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1a202c;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* Tab Menu */
+
+.tab-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.tab-btn {
+    background: white;
+    color: #4a5568;
+    border: 1px solid #e2e8f0;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+
+/* Card Profil */
+
+.profile-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    max-width: 550px;
+    margin: 0 auto;
+    border: 1px solid #e2e8f0;
+}
+
+.avatar-placeholder {
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+.profile-card h1 {
+    font-size: 2rem;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+.info-group {
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px dashed #cbd5e1;
+    text-align: left;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    color: #64748b;
+    font-weight: 600;
+    width: 120px;
+}
+
+.info-value {
+    color: #0f172a;
+    font-weight: 600;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.btn-zodiak {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);
+    transition: all 0.2s ease;
+}
+
+
+/* Grid Film */
+
+.section-title {
+    font-size: 1.6rem;
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.poster-wrapper {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background-color: #000;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.movie-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.movie-info h3 {
+    font-size: 0.95rem;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.movie-year {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+
+/* Real Alert Pop-Up */
+
+.modal-overlay {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(15, 23, 42, 0.7) !important;
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999 !important;
+}
+
+.modal-content {
+    background: #ffffff !important;
+    padding: 35px;
+    border-radius: 24px;
+    max-width: 440px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.3);
+    border: 1px solid #e2e8f0;
+}
+
+.modal-content h2 {
+    font-size: 1.15rem;
+    color: #f59e0b;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.zodiak-image-wrapper {
+    width: 100%;
+    height: 240px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.zodiak-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.modal-content h3 {
+    font-size: 1.3rem;
+    color: #0f172a;
+    margin-top: 15px;
+}
+
+.modal-birth-date {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.zodiak-quote {
+    font-size: 0.95rem;
+    color: #4f46e5;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.btn-close {
+    background: #e2e8f0;
+    color: #0f172a;
+    border: none;
+    padding: 12px 35px;
+    font-weight: 600;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+
+/* Animation */
+
+.fade-in {
+    animation: fadeInEffect 0.4s ease-in-out;
+}
+
+@keyframes fadeInEffect {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scale-up {
+    animation: scaleUpEffect 0.3s ease-in-out;
+}
+
+@keyframes scaleUpEffect {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
